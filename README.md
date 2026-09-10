@@ -127,7 +127,7 @@ It is deployed as a production Django application and includes responsive layout
 | **Frontend** | HTML5, CSS3, JavaScript, Bootstrap |
 | **Backend** | Python, Django |
 | **Database** | SQLite |
-| **Tools & Platforms** | Git, GitHub, VS Code, Render |
+| **Tools & Platforms** | Git, GitHub, VS Code, Render. |
 
 ---
 
