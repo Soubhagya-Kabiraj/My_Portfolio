@@ -1,7 +1,7 @@
 import React from "react";
 import { profile } from "../data/profile";
 import { Icon } from "./Icons";
-import { SpotifyPlaylist } from "./Spotifyplaylist";
+import { SpotifyPlaylist } from "./SpotifyPlaylist";
 
 export function Footer({ navItems, onNavigate }) {
   const year = new Date().getFullYear();
