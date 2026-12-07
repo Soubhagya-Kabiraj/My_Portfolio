@@ -1,4 +1,4 @@
-# Soubhagya Kabiraj — Developer Portfolio
+# Soubhagya Kabiraj — Developer Portfolio.
 
 A modern, single-page developer portfolio built with **React**, **Vite**, **HTML5**, **CSS3**, and **JavaScript (ES6+)**.
 
