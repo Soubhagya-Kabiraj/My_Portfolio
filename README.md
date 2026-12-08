@@ -38,16 +38,6 @@ This repository contains the source code for my personal developer portfolio. De
 | **Hosting & CI/CD** | Vercel |
 | **Version Control** | Git, GitHub |
 
-## 💻 Getting Started
-
-Follow these steps to run a local copy of the portfolio.
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) (v18+ recommended)
-- [npm](https://www.npmjs.com/) (bundled with Node.js)
-
-
 ## 📁 Project Structure
 
 ```text
